@@ -1,0 +1,24 @@
+# Пример 2 (Этап 5): ни один элемент не равен 9 -> результат [1, 1, 1, 1, 1, 1, 1]
+acc = 1
+mem[10] = acc
+acc = 2
+mem[11] = acc
+acc = 3
+mem[12] = acc
+acc = 4
+mem[13] = acc
+acc = 5
+mem[14] = acc
+acc = 6
+mem[15] = acc
+acc = 8
+mem[16] = acc
+
+acc = 9
+mem[10] != acc
+mem[11] != acc
+mem[12] != acc
+mem[13] != acc
+mem[14] != acc
+mem[15] != acc
+mem[16] != acc

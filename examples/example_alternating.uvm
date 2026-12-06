@@ -1,0 +1,29 @@
+# Пример 3 (Этап 5): чередующиеся значения с использованием чтения со смещением
+acc = 9
+mem[0] = acc
+acc = 100
+mem[1] = acc
+
+# Читаем mem[0 + 0] -> 9, пишем в mem[10]..mem[13]
+acc = 0
+acc = mem[acc + 0]
+mem[10] = acc
+mem[12] = acc
+mem[14] = acc
+mem[16] = acc
+
+# Читаем mem[0 + 1] -> 100, пишем в mem[11], mem[13], mem[15]
+acc = 0
+acc = mem[acc + 1]
+mem[11] = acc
+mem[13] = acc
+mem[15] = acc
+
+acc = 9
+mem[10] != acc
+mem[11] != acc
+mem[12] != acc
+mem[13] != acc
+mem[14] != acc
+mem[15] != acc
+mem[16] != acc

@@ -1,0 +1,51 @@
+# Задача Варианта 14 (Этап 5):
+# Вектор длины 7 (адреса 0..6): [9, 15, 9, 0, 9, 42, 7]
+# Поэлементно выполнить "!=" с числом 9 и записать в новый вектор (адреса 10..16)
+
+acc = 9
+mem[0] = acc
+acc = 15
+mem[1] = acc
+acc = 9
+mem[2] = acc
+acc = 0
+mem[3] = acc
+acc = 9
+mem[4] = acc
+acc = 42
+mem[5] = acc
+acc = 7
+mem[6] = acc
+
+# Копируем исходный вектор в новый вектор (адреса 10..16)
+acc = 0
+acc = mem[acc + 0]
+mem[10] = acc
+acc = 0
+acc = mem[acc + 1]
+mem[11] = acc
+acc = 0
+acc = mem[acc + 2]
+mem[12] = acc
+acc = 0
+acc = mem[acc + 3]
+mem[13] = acc
+acc = 0
+acc = mem[acc + 4]
+mem[14] = acc
+acc = 0
+acc = mem[acc + 5]
+mem[15] = acc
+acc = 0
+acc = mem[acc + 6]
+mem[16] = acc
+
+# Применяем "!=" с числом 9 к каждому элементу нового вектора
+acc = 9
+mem[10] != acc
+mem[11] != acc
+mem[12] != acc
+mem[13] != acc
+mem[14] != acc
+mem[15] != acc
+mem[16] != acc

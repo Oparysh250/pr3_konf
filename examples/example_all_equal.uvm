@@ -1,0 +1,25 @@
+# Пример 1 (Этап 5): все элементы вектора равны 9 -> результат [0, 0, 0, 0, 0, 0, 0]
+acc = 9
+mem[0] = acc
+mem[1] = acc
+mem[2] = acc
+mem[3] = acc
+mem[4] = acc
+mem[5] = acc
+mem[6] = acc
+
+mem[10] = acc
+mem[11] = acc
+mem[12] = acc
+mem[13] = acc
+mem[14] = acc
+mem[15] = acc
+mem[16] = acc
+
+mem[10] != acc
+mem[11] != acc
+mem[12] != acc
+mem[13] != acc
+mem[14] != acc
+mem[15] != acc
+mem[16] != acc
